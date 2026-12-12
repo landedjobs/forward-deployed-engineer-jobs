@@ -1,5 +1,345 @@
 [
   {
+    "dedupeKey": "job:a3ad6ee3-23d7-4b23-a525-f4d4c1159211",
+    "companyId": "company_94331af4b4c9f156400dd00933f4ad34",
+    "company": "CoreWeave",
+    "companyDomain": "coreweave.com",
+    "role": "Senior Software Engineer II, Inference – Support / FDE",
+    "applyUrl": "https://www.landed.jobs/jobs/a3ad6ee3-23d7-4b23-a525-f4d4c1159211?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Aa3ad6ee3-23d7-4b23-a525-f4d4c1159211",
+    "location": "Sunnyvale, CA · Bellevue, WA",
+    "locations": [
+      "Sunnyvale, CA",
+      "Bellevue, WA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "LLMs",
+      "vLLM",
+      "fine-tuning",
+      "multi-GPU",
+      "RAG"
+    ],
+    "posted": "2026-12-09T20:46:15.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$39.2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:a551ecd7-a8a5-49e7-b6a5-b60068a438a1",
+    "companyId": "company_94331af4b4c9f156400dd00933f4ad34",
+    "company": "CoreWeave",
+    "companyDomain": "coreweave.com",
+    "role": "Senior Software Engineer I, Inference – Support / FDE",
+    "applyUrl": "https://www.landed.jobs/jobs/a551ecd7-a8a5-49e7-b6a5-b60068a438a1?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Aa551ecd7-a8a5-49e7-b6a5-b60068a438a1",
+    "location": "Sunnyvale, CA · Bellevue, WA",
+    "locations": [
+      "Sunnyvale, CA",
+      "Bellevue, WA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "LLMs",
+      "vLLM",
+      "fine-tuning",
+      "multi-GPU",
+      "RAG"
+    ],
+    "posted": "2026-12-09T20:42:30.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$39.2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:088affe3-812f-44b6-a8a1-326a7f31046c",
+    "companyId": "company_07467d1a2512db17fe4e725c197a08ca",
+    "company": "VAST Data",
+    "companyDomain": "vastdata.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/088affe3-812f-44b6-a8a1-326a7f31046c?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A088affe3-812f-44b6-a8a1-326a7f31046c",
+    "location": "San Jose, CA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "posted": "2026-12-09T20:31:52.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$30B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:20b9ba7c-fb37-4953-be15-9efd828e205f",
+    "companyId": "company_07467d1a2512db17fe4e725c197a08ca",
+    "company": "VAST Data",
+    "companyDomain": "vastdata.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/20b9ba7c-fb37-4953-be15-9efd828e205f?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A20b9ba7c-fb37-4953-be15-9efd828e205f",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "posted": "2026-12-09T20:31:52.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$30B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:238a31a1-5e48-4a58-a010-55b4a60fccf1",
+    "companyId": "company_07467d1a2512db17fe4e725c197a08ca",
+    "company": "VAST Data",
+    "companyDomain": "vastdata.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/238a31a1-5e48-4a58-a010-55b4a60fccf1?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A238a31a1-5e48-4a58-a010-55b4a60fccf1",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "posted": "2026-12-09T20:31:52.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$30B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:36510900-b277-4d84-bde2-8fd3efcff0e5",
+    "companyId": "company_07467d1a2512db17fe4e725c197a08ca",
+    "company": "VAST Data",
+    "companyDomain": "vastdata.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/36510900-b277-4d84-bde2-8fd3efcff0e5?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A36510900-b277-4d84-bde2-8fd3efcff0e5",
+    "location": "Campbell, CA",
+    "locations": [
+      "Campbell, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "posted": "2026-12-09T20:31:52.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$30B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:93e507cf-1a91-40b0-bf85-3aa877af907f",
+    "companyId": "company_07467d1a2512db17fe4e725c197a08ca",
+    "company": "VAST Data",
+    "companyDomain": "vastdata.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/93e507cf-1a91-40b0-bf85-3aa877af907f?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A93e507cf-1a91-40b0-bf85-3aa877af907f",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "PyTorch",
+      "TensorFlow",
+      "API endpoints",
+      "automation tools",
+      "scripts"
+    ],
+    "posted": "2026-12-09T20:31:52.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$30B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:7bcab86d-849f-4718-83b2-44574adedd09",
+    "companyId": "company_f3ac1dcdf59a10a205d7f6ab1ec41254",
+    "company": "SpaceX",
+    "companyDomain": "spacex.com",
+    "role": "Regional Director, Forward Deployed Engineering - Healthcare and Life Sciences",
+    "applyUrl": "https://www.landed.jobs/jobs/7bcab86d-849f-4718-83b2-44574adedd09?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A7bcab86d-849f-4718-83b2-44574adedd09",
+    "location": "New York City, NY · San Francisco, CA",
+    "locations": [
+      "New York City, NY",
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "director",
+    "skills": [
+      "observability",
+      "Python",
+      "TypeScript",
+      "JavaScript"
+    ],
+    "posted": "2026-12-09T17:57:39.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hardware 50",
+      "$1.4T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:4798221a-b1ca-475c-acb8-f4ca40e4d394",
+    "companyId": "company_f3ac1dcdf59a10a205d7f6ab1ec41254",
+    "company": "SpaceX",
+    "companyDomain": "spacex.com",
+    "role": "Regional Director, Forward Deployed Engineering - Healthcare and Life Sciences",
+    "applyUrl": "https://www.landed.jobs/jobs/4798221a-b1ca-475c-acb8-f4ca40e4d394?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A4798221a-b1ca-475c-acb8-f4ca40e4d394",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "director",
+    "skills": [
+      "observability",
+      "Python",
+      "TypeScript",
+      "JavaScript"
+    ],
+    "posted": "2026-12-09T17:57:38.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hardware 50",
+      "$1.4T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:d0795bcc-0efc-4f9f-b481-efdc88342692",
+    "companyId": "company_88ed6a00f9e01e53c0b3008743cdef25",
+    "company": "n8n",
+    "companyDomain": "n8n.io",
+    "role": "Forward Deployed Engineer - US East Coast",
+    "applyUrl": "https://www.landed.jobs/jobs/d0795bcc-0efc-4f9f-b481-efdc88342692?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ad0795bcc-0efc-4f9f-b481-efdc88342692",
+    "location": "🌐 Remote (US, Georgia)",
+    "locations": [
+      "Massachusetts, MA",
+      "California, CA",
+      "Pennsylvania, PA",
+      "Florida, NY",
+      "New York City, NY",
+      "Virginia, VA",
+      "Illinois, IL",
+      "Georgia",
+      "Washington, WA",
+      "Colorado, CO",
+      "New Jersey, NJ",
+      "North Carolina, NC",
+      "Texas, TX"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "full-stack or backend engineering",
+      "APIs",
+      "automation pipelines",
+      "custom nodes",
+      "authentication patterns",
+      "data models",
+      "event-driven systems",
+      "workflow automation tools",
+      "n8n",
+      "connectors",
+      "SDKs"
+    ],
+    "posted": "2026-12-09T08:16:44.556Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$5.2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:fdac9517-06bf-4dac-b89f-80c3871c102e",
+    "companyId": "company_f3ac1dcdf59a10a205d7f6ab1ec41254",
+    "company": "SpaceX",
+    "companyDomain": "spacex.com",
+    "role": "Regional Director, Forward Deployed Engineering - Financial Services",
+    "applyUrl": "https://www.landed.jobs/jobs/fdac9517-06bf-4dac-b89f-80c3871c102e?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Afdac9517-06bf-4dac-b89f-80c3871c102e",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "director",
+    "skills": [
+      "observability",
+      "Python",
+      "TypeScript",
+      "JavaScript"
+    ],
+    "posted": "2026-12-09T04:33:24.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hardware 50",
+      "$1.4T valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:42a61a9b-99ad-4b54-915b-5e81a9366b57",
     "companyId": "company_6268792d1010ee198befb473acab3907",
     "company": "Salesforce",
@@ -588,7 +928,7 @@
     "companyId": "company_bcafe00004ab4360110a2c8857a2acaa",
     "company": "Simile",
     "companyDomain": "simile.ai",
-    "role": "Lead Forward Deployed Engineer - Member of Technical Staff",
+    "role": "Forward Deployed Engineer - Member of Technical Staff",
     "applyUrl": "https://www.landed.jobs/jobs/4857825a-7d4a-41be-b440-e34c72e588c3?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A4857825a-7d4a-41be-b440-e34c72e588c3",
     "location": "San Francisco, CA · New York City, NY",
     "locations": [
@@ -707,64 +1047,6 @@
     ]
   },
   {
-    "dedupeKey": "job:957c5541-f4c9-4780-82fe-5207e8cefd2d",
-    "companyId": "company_f3ac1dcdf59a10a205d7f6ab1ec41254",
-    "company": "SpaceX",
-    "companyDomain": "spacex.com",
-    "role": "Regional Director, Forward Deployed Engineering",
-    "applyUrl": "https://www.landed.jobs/jobs/957c5541-f4c9-4780-82fe-5207e8cefd2d?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A957c5541-f4c9-4780-82fe-5207e8cefd2d",
-    "location": "New York City, NY +2",
-    "locations": [
-      "New York City, NY",
-      "Austin, TX",
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [
-      "Python",
-      "TypeScript",
-      "JavaScript"
-    ],
-    "posted": "2026-11-30T17:31:31.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hardware 50",
-      "$1.4T valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:92c6caac-5840-483a-95e6-fae21f5605dd",
-    "companyId": "company_f3ac1dcdf59a10a205d7f6ab1ec41254",
-    "company": "SpaceX",
-    "companyDomain": "spacex.com",
-    "role": "Regional Director, Forward Deployed Engineering",
-    "applyUrl": "https://www.landed.jobs/jobs/92c6caac-5840-483a-95e6-fae21f5605dd?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A92c6caac-5840-483a-95e6-fae21f5605dd",
-    "location": "San Francisco, CA +2",
-    "locations": [
-      "San Francisco, CA",
-      "Austin, TX",
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [
-      "Python",
-      "TypeScript",
-      "JavaScript"
-    ],
-    "posted": "2026-11-30T17:31:29.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hardware 50",
-      "$1.4T valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:e7154c4b-dc2d-4362-8b48-8f16818fbfca",
     "companyId": "company_836ffd48c7b0e62aeefda44a2ffcbb1c",
     "company": "Anduril Industries",
@@ -786,58 +1068,6 @@
     "companyBadges": [
       "TrueUp Hot 200",
       "$61B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:0342ab4e-0729-44bd-b881-d95555375321",
-    "companyId": "company_f3ac1dcdf59a10a205d7f6ab1ec41254",
-    "company": "SpaceX",
-    "companyDomain": "spacex.com",
-    "role": "Regional Director, Forward Deployed Engineering - Public Sector",
-    "applyUrl": "https://www.landed.jobs/jobs/0342ab4e-0729-44bd-b881-d95555375321?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A0342ab4e-0729-44bd-b881-d95555375321",
-    "location": "Washington, D.C., DC",
-    "locations": [
-      "Washington, D.C., DC"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [
-      "Python",
-      "TypeScript",
-      "JavaScript"
-    ],
-    "posted": "2026-11-30T04:42:59.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hardware 50",
-      "$1.4T valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:439f471d-b103-4469-9ac5-3e21d485db14",
-    "companyId": "company_37a251ff42e155391e74c997d0780fe6",
-    "company": "Epirus",
-    "companyDomain": "epirusinc.com",
-    "role": "Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/439f471d-b103-4469-9ac5-3e21d485db14?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A439f471d-b103-4469-9ac5-3e21d485db14",
-    "location": "Torrance, CA",
-    "locations": [
-      "Torrance, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "usability testing"
-    ],
-    "posted": "2026-11-25T22:06:59.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hardware 50",
-      "$1.4B valuation"
     ]
   },
   {
@@ -978,38 +1208,6 @@
     "companyBadges": [
       "YC S20",
       "$2.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:ab4317a3-35e0-4549-9e2a-6f3aa6647db2",
-    "companyId": "company_505aadec12321d72d448e7366c49ab96",
-    "company": "Databricks",
-    "companyDomain": "databricks.com",
-    "role": "Forward Deployed Program Lead",
-    "applyUrl": "https://www.landed.jobs/jobs/ab4317a3-35e0-4549-9e2a-6f3aa6647db2?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Aab4317a3-35e0-4549-9e2a-6f3aa6647db2",
-    "location": "London, UK +2",
-    "locations": [
-      "London, UK",
-      "New York City, NY",
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Databricks",
-      "AI agents",
-      "TypeScript",
-      "Go",
-      "SQL",
-      "React"
-    ],
-    "posted": "2026-11-23T20:32:40.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$190B valuation"
     ]
   },
   {
@@ -1465,110 +1663,228 @@
     ]
   },
   {
-    "dedupeKey": "job:ab80ec16-9e2c-46e1-bab1-99f7707eb1ae",
-    "companyId": "company_24518088d9929534199e88eb0d2a46cc",
-    "company": "Analog Devices",
-    "companyDomain": "analog.com",
-    "role": "Principal Forward Deployed Engineer, Enterprise AI Productivity",
-    "applyUrl": "https://www.landed.jobs/jobs/ab80ec16-9e2c-46e1-bab1-99f7707eb1ae?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Aab80ec16-9e2c-46e1-bab1-99f7707eb1ae",
-    "location": "Dallas, TX · San Jose, CA",
+    "dedupeKey": "job:10bb1323-412c-4045-9f04-169df75895bc",
+    "companyId": "company_c4bb4ff6416e56e835bd93032c41cfcc",
+    "company": "Datafold",
+    "companyDomain": "datafold.com",
+    "role": "Forward Deployed Engineer - US & Canada",
+    "applyUrl": "https://www.landed.jobs/jobs/10bb1323-412c-4045-9f04-169df75895bc?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A10bb1323-412c-4045-9f04-169df75895bc",
+    "location": "🌐 Remote (Canada, US)",
     "locations": [
-      "Dallas, TX",
-      "San Jose, CA"
+      "US",
+      "Canada"
     ],
-    "remote": "",
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "AI agents",
+      "Snowflake",
+      "Databricks",
+      "SQL"
+    ],
+    "posted": "2026-12-11T15:03:46.646Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC S20",
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:de97304c-ce97-41fd-a5e6-e881ffb9d241",
+    "companyId": "company_1f67f44ac62f818b22bf970b6c815df6",
+    "company": "Nutanix",
+    "companyDomain": "nutanix.com",
+    "role": "Forward Deployed Engineer, Nutanix Database Service (SQL Server)",
+    "applyUrl": "https://www.landed.jobs/jobs/de97304c-ce97-41fd-a5e6-e881ffb9d241?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ade97304c-ce97-41fd-a5e6-e881ffb9d241",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
     "region": "us",
     "family": "developer_relations_solutions",
-    "level": "principal",
+    "level": "senior",
     "skills": [
-      "product strategy",
-      "agentic systems",
-      "LLMs",
-      "RAG",
-      "observability",
-      "AWS"
+      "SQL"
     ],
-    "posted": "2026-11-12T00:00:00.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-11T00:31:11.565Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Power 50",
+      "$15.9B valuation",
       "Public"
     ]
   },
   {
-    "dedupeKey": "job:fa4e83bd-343f-4366-84f2-153494ea8bdf",
-    "companyId": "company_3cbb86390559ca50940d2e2d1c8a9632",
-    "company": "Judi Health",
-    "companyDomain": "judi.health",
-    "role": "Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/fa4e83bd-343f-4366-84f2-153494ea8bdf?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Afa4e83bd-343f-4366-84f2-153494ea8bdf",
-    "location": "New York City, NY",
+    "dedupeKey": "job:77e0bee7-5a4f-490a-89ae-9cf413151f99",
+    "companyId": "company_2a7dba507b543faa844321ae6998a408",
+    "company": "Twenty",
+    "companyDomain": "twenty.com",
+    "role": "Senior Forward Deployed Operator - MD",
+    "applyUrl": "https://www.landed.jobs/jobs/77e0bee7-5a4f-490a-89ae-9cf413151f99?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A77e0bee7-5a4f-490a-89ae-9cf413151f99",
+    "location": "Fort Meade, MD",
     "locations": [
-      "New York City, NY"
+      "Fort Meade, MD"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "penetration testing"
+    ],
+    "posted": "2026-12-10T21:48:09.075Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC S23",
+      "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:464ab0f4-c069-49e9-957e-6cd9640eb01c",
+    "companyId": "company_8d7cdc071c691a74083998fa72f8d739",
+    "company": "Ivo Inc.",
+    "companyDomain": "ivo.ai",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/464ab0f4-c069-49e9-957e-6cd9640eb01c?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A464ab0f4-c069-49e9-957e-6cd9640eb01c",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-10T20:57:37.755Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$360M valuation",
+      "Series B"
+    ]
+  },
+  {
+    "dedupeKey": "job:0c94ba85-5e57-470c-9d11-c8ea5d56f412",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "Forward Deployed Systems Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/0c94ba85-5e57-470c-9d11-c8ea5d56f412?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A0c94ba85-5e57-470c-9d11-c8ea5d56f412",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-10T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:0f5b9bfe-8f94-4322-835a-e9528c9b21d2",
+    "companyId": "company_1d67bbc9737b3cd194e4b9fa31509887",
+    "company": "Workday",
+    "companyDomain": "workday.com",
+    "role": "Senior Manager, Forward Deployed Engineering - Data Cloud",
+    "applyUrl": "https://www.landed.jobs/jobs/0f5b9bfe-8f94-4322-835a-e9528c9b21d2?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A0f5b9bfe-8f94-4322-835a-e9528c9b21d2",
+    "location": "Pleasanton, CA",
+    "locations": [
+      "Pleasanton, CA"
     ],
     "remote": "hybrid",
     "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-10T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$39.6B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:d80c7a09-ea8a-460e-83ff-a511a4672375",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/d80c7a09-ea8a-460e-83ff-a511a4672375?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ad80c7a09-ea8a-460e-83ff-a511a4672375",
+    "location": "Arlington, VA",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "go",
+      "AWS",
+      "Azure",
+      "Docker",
+      "IaC",
+      "Jenkins",
+      "Kubernetes"
+    ],
+    "posted": "2026-12-10T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:df3674bc-733f-4376-b705-a811bf2869f2",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "Forward Deployed Systems Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/df3674bc-733f-4376-b705-a811bf2869f2?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Adf3674bc-733f-4376-b705-a811bf2869f2",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-10T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:88bdef5c-d416-4f5f-a66c-d86d3a3943aa",
+    "companyId": "company_dba7642518104e7839b8d45ad39d6c6d",
+    "company": "Lumafield",
+    "companyDomain": "lumafield.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/88bdef5c-d416-4f5f-a66c-d86d3a3943aa?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A88bdef5c-d416-4f5f-a66c-d86d3a3943aa",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Atlanta, GA",
+      "Charlotte, NC"
+    ],
+    "remote": "remote",
+    "region": "remote",
     "family": "developer_relations_solutions",
     "level": "mid",
-    "skills": [
-      "AI agents",
-      "large language models"
-    ],
-    "posted": "2026-11-11T19:52:07.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp FinTech 50",
-      "$3.3B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:7cc0b8b3-7b40-4be9-a0ac-877901c0dad8",
-    "companyId": "company_37af3fd55de19c5ed0c5e4674070701e",
-    "company": "Axon",
-    "companyDomain": "axon.com",
-    "role": "Software Engineering Manager, Forward Deployed Engineering",
-    "applyUrl": "https://www.landed.jobs/jobs/7cc0b8b3-7b40-4be9-a0ac-877901c0dad8?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A7cc0b8b3-7b40-4be9-a0ac-877901c0dad8",
-    "location": "Sterling, VA",
-    "locations": [
-      "Sterling, VA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
     "skills": [],
-    "posted": "2026-11-11T14:16:26.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-09T16:44:51.508Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Remote 200",
-      "$42.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:1dacdfb0-f69f-4b66-a1fd-c37e12158f62",
-    "companyId": "company_c27504569443304f08e446a8921f7917",
-    "company": "F5",
-    "companyDomain": "f5.com",
-    "role": "Forward Deployed Engineer - AI Security",
-    "applyUrl": "https://www.landed.jobs/jobs/1dacdfb0-f69f-4b66-a1fd-c37e12158f62?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A1dacdfb0-f69f-4b66-a1fd-c37e12158f62",
-    "location": "San Jose, CA +4",
-    "locations": [
-      "San Jose, CA",
-      "Boulder, CO",
-      "Seattle, WA",
-      "New York City, NY",
-      "Spokane Valley, WA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-11T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$22.9B valuation"
+      "Series C"
     ]
   },
   {
@@ -1858,34 +2174,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$5.6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f341ff2c-0df7-467d-b731-ef2b46a6a0ab",
-    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
-    "company": "Charles Schwab",
-    "companyDomain": "schwab.com",
-    "role": "Director - AI Forward Deployed Engineering (PL)",
-    "applyUrl": "https://www.landed.jobs/jobs/f341ff2c-0df7-467d-b731-ef2b46a6a0ab?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Af341ff2c-0df7-467d-b731-ef2b46a6a0ab",
-    "location": "San Francisco, CA +3",
-    "locations": [
-      "San Francisco, CA",
-      "Austin, TX",
-      "Westlake, TX",
-      "Orlando, FL"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [
-      "CI/CD",
-      "LLMs"
-    ],
-    "posted": "2026-12-03T05:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
     ]
   },
   {
@@ -2354,42 +2642,6 @@
     ]
   },
   {
-    "dedupeKey": "job:ff5b27b1-9cd9-4d94-b0d0-ba28c2a96bff",
-    "companyId": "company_20751c6afb30b56e8243e199076331ba",
-    "company": "CDW",
-    "companyDomain": "cdw.com",
-    "role": "Forward Deployed Engineer - GCP - Commercial",
-    "applyUrl": "https://www.landed.jobs/jobs/ff5b27b1-9cd9-4d94-b0d0-ba28c2a96bff?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Aff5b27b1-9cd9-4d94-b0d0-ba28c2a96bff",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "Python",
-      "large language models",
-      "retrieval-augmented generation",
-      "agentic workflows",
-      "AWS",
-      "Google Cloud",
-      "Azure",
-      "observability",
-      "vector databases",
-      "Kubernetes",
-      "containers",
-      "infrastructure as code"
-    ],
-    "posted": "2026-11-24T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$18.9B valuation",
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:f44180bf-bf8e-4d45-8254-39b896d1586a",
     "companyId": "company_5daf993834eb55a3546fb1f0ef3e03b2",
     "company": "project44",
@@ -2550,6 +2802,33 @@
     "companyTier": "B",
     "companyBadges": [
       "$3.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:8e25d3d2-dce5-488e-b354-44cd7659a021",
+    "companyId": "company_10fc6714415fa2e42d6dea23898d4910",
+    "company": "RealPage",
+    "companyDomain": "realpage.com",
+    "role": "Forward Deployed Engineer (Real Estate)",
+    "applyUrl": "https://www.landed.jobs/jobs/8e25d3d2-dce5-488e-b354-44cd7659a021?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A8e25d3d2-dce5-488e-b354-44cd7659a021",
+    "location": "Richardson, TX",
+    "locations": [
+      "Richardson, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "Python",
+      "go",
+      "SQL"
+    ],
+    "posted": "2026-11-20T05:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "TrueUp Real Estate Tech 50",
+      "$9.6B valuation"
     ]
   },
   {
@@ -2754,15 +3033,16 @@
     "companyDomain": "staffbase.com",
     "role": "Senior Forward Deployed Engineer - Global Markets",
     "applyUrl": "https://www.landed.jobs/jobs/fa7f488f-61cc-428a-b4a2-a84cebf9311f?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Afa7f488f-61cc-428a-b4a2-a84cebf9311f",
-    "location": "Connecticut, CT +6",
+    "location": "Connecticut, CT +7",
     "locations": [
       "Connecticut, CT",
       "Florida, NY",
       "New Jersey, NJ",
       "New York City, NY",
       "Toronto, Canada",
-      "Minneapolis, MN",
-      "London, UK"
+      "Canada",
+      "US",
+      "UK"
     ],
     "remote": "",
     "region": "us",
@@ -2936,6 +3216,35 @@
     "companyBadges": [
       "$2B valuation",
       "Late stage"
+    ]
+  },
+  {
+    "dedupeKey": "job:6721605b-d72d-4b1d-8aa5-7cd50b3631ed",
+    "companyId": "company_1d67bbc9737b3cd194e4b9fa31509887",
+    "company": "Workday",
+    "companyDomain": "workday.com",
+    "role": "Senior/Principal Forward Deployed Engineer, AI Products",
+    "applyUrl": "https://www.landed.jobs/jobs/6721605b-d72d-4b1d-8aa5-7cd50b3631ed?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A6721605b-d72d-4b1d-8aa5-7cd50b3631ed",
+    "location": "Pleasanton, CA +6",
+    "locations": [
+      "Pleasanton, CA",
+      "Home, WA",
+      "Salt Lake City, UT",
+      "Atlanta, GA",
+      "Vancouver, Canada",
+      "Boulder, CO",
+      "Toronto, Canada"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-11-19T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$39.6B valuation",
+      "Public"
     ]
   },
   {
@@ -3272,11 +3581,11 @@
     "companyDomain": "staffbase.com",
     "role": "Senior Forward Deployed Engineer - Global Markets",
     "applyUrl": "https://www.landed.jobs/jobs/3bc7ad16-dd8d-4c53-a051-4aa5fbfc519d?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A3bc7ad16-dd8d-4c53-a051-4aa5fbfc519d",
-    "location": "London, UK +2",
+    "location": "UK +2",
     "locations": [
-      "London, UK",
-      "Minneapolis, MN",
-      "Toronto, Canada"
+      "UK",
+      "Canada",
+      "US"
     ],
     "remote": "hybrid",
     "region": "us",
@@ -3389,39 +3698,648 @@
     ]
   },
   {
-    "dedupeKey": "job:8e25d3d2-dce5-488e-b354-44cd7659a021",
-    "companyId": "company_10fc6714415fa2e42d6dea23898d4910",
-    "company": "RealPage",
-    "companyDomain": "realpage.com",
-    "role": "Forward Deployed Engineer (Real Estate)",
-    "applyUrl": "https://www.landed.jobs/jobs/8e25d3d2-dce5-488e-b354-44cd7659a021?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A8e25d3d2-dce5-488e-b354-44cd7659a021",
-    "location": "Richardson, TX",
+    "dedupeKey": "job:003717bc-063f-43bf-b4df-5bfb21df9282",
+    "companyId": "company_59ab1f0108fc6d4e3a4f758d55c1fe67",
+    "company": "Netic",
+    "companyDomain": "netic.ai",
+    "role": "Forward Deployed Engineer (New Grad)",
+    "applyUrl": "https://www.landed.jobs/jobs/003717bc-063f-43bf-b4df-5bfb21df9282?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A003717bc-063f-43bf-b4df-5bfb21df9282",
+    "location": "San Francisco, CA",
     "locations": [
-      "Richardson, TX"
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "entry",
+    "skills": [
+      "Databricks",
+      "Python",
+      "TypeScript",
+      "Node",
+      "React",
+      "LLM",
+      "RAG",
+      "fine-tuning",
+      "vector databases"
+    ],
+    "posted": "2026-12-11T01:20:54.748Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series B"
+    ]
+  },
+  {
+    "dedupeKey": "job:d34f8841-7ae3-43e5-b883-434cae35ed4b",
+    "companyId": "company_928f39a270a2ec1d17df5b8c8e7d9131",
+    "company": "ConductorAI",
+    "companyDomain": "conductorai.co",
+    "role": "Forward Deployed Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/d34f8841-7ae3-43e5-b883-434cae35ed4b?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ad34f8841-7ae3-43e5-b883-434cae35ed4b",
+    "location": "Honolulu, HI",
+    "locations": [
+      "Honolulu, HI"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "TS",
+      "Python",
+      "LLMs"
+    ],
+    "posted": "2026-12-10T23:09:20.937Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:f4643e20-3ce5-4851-acf7-f42a0a9cb27f",
+    "companyId": "company_4d0b039ec008755a3f59c4455da37752",
+    "company": "Provectus",
+    "companyDomain": "provectus.com",
+    "role": "Forward Deployed Engineer.",
+    "applyUrl": "https://www.landed.jobs/jobs/f4643e20-3ce5-4851-acf7-f42a0a9cb27f?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Af4643e20-3ce5-4851-acf7-f42a0a9cb27f",
+    "location": "New York City, NY +3",
+    "locations": [
+      "New York City, NY",
+      "New Jersey, NJ",
+      "Connecticut, CT",
+      "Pennsylvania, PA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-12-10T20:47:40.720Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:b52651a6-e603-44d0-ac85-3be7b99564c1",
+    "companyId": "company_33f4a6b0272ef0ff18a6f547a0b15dca",
+    "company": "Ellipsis Health",
+    "companyDomain": "ellipsishealth.com",
+    "role": "Lead Backend Engineer, Forward Deployed",
+    "applyUrl": "https://www.landed.jobs/jobs/b52651a6-e603-44d0-ac85-3be7b99564c1?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ab52651a6-e603-44d0-ac85-3be7b99564c1",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [
+      "TypeScript",
+      "js",
+      "GraphQL",
+      "distributed systems",
+      "microservices",
+      "AWS",
+      "Azure",
+      "Kubernetes",
+      "SQL",
+      "PostgreSQL",
+      "MongoDB",
+      "CI/CD"
+    ],
+    "posted": "2026-12-10T19:55:13.574Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:50f7dcae-3df1-4eb2-bb52-2f940182e83b",
+    "companyId": "company_b9a5778bc91f277674bb47353fa57fee",
+    "company": "Worldscape",
+    "companyDomain": "worldscape.ai",
+    "role": "AFSIM Software Engineer, Forward Deployed",
+    "applyUrl": "https://www.landed.jobs/jobs/50f7dcae-3df1-4eb2-bb52-2f940182e83b?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A50f7dcae-3df1-4eb2-bb52-2f940182e83b",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Redmond, WA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "posted": "2026-12-10T18:47:10.151Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:71a3916e-063d-426f-9228-071d28e8e407",
+    "companyId": "company_296a028434032c88546c1f34d8d02667",
+    "company": "Afresh",
+    "companyDomain": "afresh.com",
+    "role": "Director, Forward Deployed Engineering",
+    "applyUrl": "https://www.landed.jobs/jobs/71a3916e-063d-426f-9228-071d28e8e407?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A71a3916e-063d-426f-9228-071d28e8e407",
+    "location": "San Francisco, CA · US",
+    "locations": [
+      "San Francisco, CA",
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "director",
+    "skills": [
+      "AI agents"
+    ],
+    "posted": "2026-12-10T17:37:59.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series B"
+    ]
+  },
+  {
+    "dedupeKey": "job:aeb77a0c-6bd4-49fb-a33d-4ff73e3f0760",
+    "companyId": "company_634babe35cdf0b3d0521eda84f59e937",
+    "company": "Wipro Limited",
+    "companyDomain": "wipro.com",
+    "role": "FORWARD DEPLOYED AI ENGINEER",
+    "applyUrl": "https://www.landed.jobs/jobs/aeb77a0c-6bd4-49fb-a33d-4ff73e3f0760?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Aaeb77a0c-6bd4-49fb-a33d-4ff73e3f0760",
+    "location": "Lake Mary, FL",
+    "locations": [
+      "Lake Mary, FL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "Terraform",
+      "CI/CD",
+      "LLM",
+      "RAG",
+      "vector search"
+    ],
+    "posted": "2026-12-10T13:36:51.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:cc2518f5-ad7e-4147-8f09-97121cc82e34",
+    "companyId": "company_a9d3c0a8c961a2ed061c751c2b7a661e",
+    "company": "Hatch",
+    "companyDomain": "usehatchapp.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/cc2518f5-ad7e-4147-8f09-97121cc82e34?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Acc2518f5-ad7e-4147-8f09-97121cc82e34",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "Python",
+      "TypeScript",
+      "Go",
+      "React",
+      "LLMs"
+    ],
+    "posted": "2026-12-10T11:27:32.305Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:4c2588e7-427f-4081-9eac-13ef4135a9ca",
+    "companyId": "company_a9d3c0a8c961a2ed061c751c2b7a661e",
+    "company": "Hatch",
+    "companyDomain": "usehatchapp.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/4c2588e7-427f-4081-9eac-13ef4135a9ca?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A4c2588e7-427f-4081-9eac-13ef4135a9ca",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "Python",
+      "TypeScript",
+      "Go",
+      "React",
+      "LLMs"
+    ],
+    "posted": "2026-12-10T10:11:17.519Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:d13f7658-5c9c-47cf-8c44-506650f7d670",
+    "companyId": "company_b1bff7249c9f6dbd5ba2e00f70d96704",
+    "company": "HR Pundits Inc",
+    "companyDomain": "hrpundits.com",
+    "role": "FDE Forward Deployment Engineering Lead",
+    "applyUrl": "https://www.landed.jobs/jobs/d13f7658-5c9c-47cf-8c44-506650f7d670?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ad13f7658-5c9c-47cf-8c44-506650f7d670",
+    "location": "Miami, FL",
+    "locations": [
+      "Miami, FL"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "LLM",
+      "vector databases",
+      "Kubernetes",
+      "Docker",
+      "CI/CD",
+      "model evaluation",
+      "fine-tuning"
+    ],
+    "posted": "2026-12-10T07:51:41.770Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:6815947d-758a-4e14-898e-a7fbff52acac",
+    "companyId": "company_e88f06b829f563532897bb01a3a9e48e",
+    "company": "Spotnana",
+    "companyDomain": "spotnana.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/6815947d-758a-4e14-898e-a7fbff52acac?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A6815947d-758a-4e14-898e-a7fbff52acac",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "AWS",
+      "Azure",
+      "REST APIs",
+      "distributed systems"
+    ],
+    "posted": "2026-12-10T01:32:31.545Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:00f82885-4239-429a-8cd6-80099e0411eb",
+    "companyId": "company_259c13cbc0a2ddc88b5944c70bd8b9be",
+    "company": "Condé Nast",
+    "companyDomain": "condenast.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/00f82885-4239-429a-8cd6-80099e0411eb?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A00f82885-4239-429a-8cd6-80099e0411eb",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
     ],
     "remote": "",
     "region": "us",
     "family": "developer_relations_solutions",
     "level": "",
     "skills": [
-      "Python",
-      "go",
-      "SQL"
+      "AI agents"
     ],
-    "posted": "2026-11-12T05:00:00.000Z",
-    "companyTier": "B",
+    "posted": "2026-12-10T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:9cf73b01-ace4-41c4-ae04-535f2be8459b",
+    "companyId": "company_259c13cbc0a2ddc88b5944c70bd8b9be",
+    "company": "Condé Nast",
+    "companyDomain": "condenast.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/9cf73b01-ace4-41c4-ae04-535f2be8459b?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A9cf73b01-ace4-41c4-ae04-535f2be8459b",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "AI agents"
+    ],
+    "posted": "2026-12-10T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:82735714-294d-455e-9198-7f262dc569ee",
+    "companyId": "company_634babe35cdf0b3d0521eda84f59e937",
+    "company": "Wipro Limited",
+    "companyDomain": "wipro.com",
+    "role": "Multi-Agent Workflow - Forward Deployed Engineer (FDE) L1",
+    "applyUrl": "https://www.landed.jobs/jobs/82735714-294d-455e-9198-7f262dc569ee?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A82735714-294d-455e-9198-7f262dc569ee",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "observability",
+      "RAG",
+      "Python",
+      "AI agents",
+      "AWS"
+    ],
+    "posted": "2026-12-09T18:46:14.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:be096041-bb64-45b0-8f5c-1076ba18a865",
+    "companyId": "company_634babe35cdf0b3d0521eda84f59e937",
+    "company": "Wipro Limited",
+    "companyDomain": "wipro.com",
+    "role": "Multi-Agent Workflow - Forward Deployed Engineer (FDE) L1",
+    "applyUrl": "https://www.landed.jobs/jobs/be096041-bb64-45b0-8f5c-1076ba18a865?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Abe096041-bb64-45b0-8f5c-1076ba18a865",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "observability",
+      "RAG",
+      "Python",
+      "AI agents",
+      "AWS"
+    ],
+    "posted": "2026-12-09T18:41:37.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:f8208937-ed34-4d14-b0f3-aa6d265da333",
+    "companyId": "company_634babe35cdf0b3d0521eda84f59e937",
+    "company": "Wipro Limited",
+    "companyDomain": "wipro.com",
+    "role": "Multi-Agent Workflow & Forward Deployed Engineer (FDE)",
+    "applyUrl": "https://www.landed.jobs/jobs/f8208937-ed34-4d14-b0f3-aa6d265da333?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Af8208937-ed34-4d14-b0f3-aa6d265da333",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "observability",
+      "RAG",
+      "Python",
+      "AI agents",
+      "AWS"
+    ],
+    "posted": "2026-12-09T18:35:39.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:f3152f6e-8774-446e-a134-55eab8f8c4f6",
+    "companyId": "company_be8d1f1765e43d0bf45b84cad5f79fc2",
+    "company": "PolyAI",
+    "companyDomain": "poly.ai",
+    "role": "Forward Deployed Engineer, Agentic AI (Must be located in EST)",
+    "applyUrl": "https://www.landed.jobs/jobs/f3152f6e-8774-446e-a134-55eab8f8c4f6?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Af3152f6e-8774-446e-a134-55eab8f8c4f6",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "LLM",
+      "Python",
+      "Go",
+      "C++"
+    ],
+    "posted": "2026-12-09T18:22:51.000Z",
+    "companyTier": "C",
     "companyBadges": [
-      "TrueUp Real Estate Tech 50",
-      "$9.6B valuation"
+      "$300M valuation",
+      "Series D"
     ]
   },
   {
-    "dedupeKey": "job:10b9c978-d8b1-4fc9-ab81-02c43b949c6c",
-    "companyId": "company_2f3e0997c265919ad95632f77dc9d8ec",
-    "company": "Workiva",
-    "companyDomain": "workiva.com",
-    "role": "AI Solution Development Consultant- Forward Deployed",
-    "applyUrl": "https://www.landed.jobs/jobs/10b9c978-d8b1-4fc9-ab81-02c43b949c6c?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A10b9c978-d8b1-4fc9-ab81-02c43b949c6c",
+    "dedupeKey": "job:e7cfcb0e-d5a0-4eea-9d5e-ddbcbe9866e6",
+    "companyId": "company_be8d1f1765e43d0bf45b84cad5f79fc2",
+    "company": "PolyAI",
+    "companyDomain": "poly.ai",
+    "role": "Forward Deployed Engineer, Agentic AI (Must be located in PST/CST/MST)",
+    "applyUrl": "https://www.landed.jobs/jobs/e7cfcb0e-d5a0-4eea-9d5e-ddbcbe9866e6?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ae7cfcb0e-d5a0-4eea-9d5e-ddbcbe9866e6",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "LLM",
+      "Python",
+      "Go",
+      "C++"
+    ],
+    "posted": "2026-12-09T18:21:31.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "$300M valuation",
+      "Series D"
+    ]
+  },
+  {
+    "dedupeKey": "job:bd79bdfc-84ef-40cf-982f-916cf9689005",
+    "companyId": "company_07452581c190a65c10840d1632e7613b",
+    "company": "San Francisco Compute Company",
+    "companyDomain": "sfcompute.com",
+    "role": "Forward Deployed Engineer - Infrastructure",
+    "applyUrl": "https://www.landed.jobs/jobs/bd79bdfc-84ef-40cf-982f-916cf9689005?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Abd79bdfc-84ef-40cf-982f-916cf9689005",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Go",
+      "Rust",
+      "C++",
+      "Kubernetes"
+    ],
+    "posted": "2026-12-09T17:54:05.311Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:f21ac952-2b12-4181-b141-b3e6fbebfe35",
+    "companyId": "company_07452581c190a65c10840d1632e7613b",
+    "company": "San Francisco Compute Company",
+    "companyDomain": "sfcompute.com",
+    "role": "Forward Deployed Engineer - Full Stack",
+    "applyUrl": "https://www.landed.jobs/jobs/f21ac952-2b12-4181-b141-b3e6fbebfe35?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Af21ac952-2b12-4181-b141-b3e6fbebfe35",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "enterprise deals",
+      "Go",
+      "Rust",
+      "C++",
+      "SQL",
+      "gRPC",
+      "js",
+      "React",
+      "Next.js",
+      "Kubernetes"
+    ],
+    "posted": "2026-12-09T17:52:41.204Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:76608a5a-45ca-449d-9d2a-ad89eacdc1f7",
+    "companyId": "company_4aaf82c90821373a8b3ba5b055bc892e",
+    "company": "Avathon Government",
+    "companyDomain": "avathongov.com",
+    "role": "Embedded Engineer (Forward-Deployed)",
+    "applyUrl": "https://www.landed.jobs/jobs/76608a5a-45ca-449d-9d2a-ad89eacdc1f7?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A76608a5a-45ca-449d-9d2a-ad89eacdc1f7",
+    "location": "San Antonio, TX +2",
+    "locations": [
+      "San Antonio, TX",
+      "Victorville, CA",
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "natural language processing",
+      "Python",
+      "SQL"
+    ],
+    "posted": "2026-12-09T17:25:06.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:545c090e-9044-4b2a-bf01-64762aa107c3",
+    "companyId": "company_2cc3d3eeae4f1fbd693ff987201220fa",
+    "company": "Sparta",
+    "companyDomain": "spartacommodities.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/545c090e-9044-4b2a-bf01-64762aa107c3?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A545c090e-9044-4b2a-bf01-64762aa107c3",
+    "location": "London, UK · Houston, TX",
+    "locations": [
+      "London, UK",
+      "Houston, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "Python",
+      "TypeScript",
+      "Kotlin",
+      "LLMs"
+    ],
+    "posted": "2026-12-09T17:17:31.088Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:9ac00f4e-8605-4ae8-a250-8b32be4974e4",
+    "companyId": "company_af62d4efeca46f69e55dd536a9dfa0d8",
+    "company": "Elph",
+    "companyDomain": "elph.com",
+    "role": "Forward Deployed Engineering Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/9ac00f4e-8605-4ae8-a250-8b32be4974e4?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A9ac00f4e-8605-4ae8-a250-8b32be4974e4",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-09T16:33:44.362Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:43f28378-e5fa-4f5c-9edc-f90ec3792f31",
+    "companyId": "company_af62d4efeca46f69e55dd536a9dfa0d8",
+    "company": "Elph",
+    "companyDomain": "elph.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/43f28378-e5fa-4f5c-9edc-f90ec3792f31?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A43f28378-e5fa-4f5c-9edc-f90ec3792f31",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-09T16:33:35.788Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:6eb16b3c-c66b-4e60-a298-d7c21d685618",
+    "companyId": "company_d845fceb86b23150baf38a08875d57f9",
+    "company": "Endava",
+    "companyDomain": "endava.com",
+    "role": "Senior Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/6eb16b3c-c66b-4e60-a298-d7c21d685618?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A6eb16b3c-c66b-4e60-a298-d7c21d685618",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -3430,48 +4348,125 @@
     "region": "remote",
     "family": "developer_relations_solutions",
     "level": "senior",
-    "skills": [
-      "Salesforce",
-      "retrieval-augmented generation",
-      "AI agents"
-    ],
-    "posted": "2026-11-11T00:00:00.000Z",
-    "companyTier": "B",
+    "skills": [],
+    "posted": "2026-12-09T15:08:25.863Z",
+    "companyTier": "C",
     "companyBadges": [
-      "$3.4B valuation",
+      "$160M valuation",
       "Public"
     ]
   },
   {
-    "dedupeKey": "job:e1093329-70e5-44c9-9c1e-ec00e6fd08b7",
-    "companyId": "company_125fc0580fbca48b3a504f0cc6454776",
-    "company": "Chalk",
-    "companyDomain": "chalk.ai",
-    "role": "Forward Deployed Engineer - New Grad",
-    "applyUrl": "https://www.landed.jobs/jobs/e1093329-70e5-44c9-9c1e-ec00e6fd08b7?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ae1093329-70e5-44c9-9c1e-ec00e6fd08b7",
+    "dedupeKey": "job:81cdec3f-27b4-413f-9daa-94d9d9cbc34b",
+    "companyId": "company_b189f735011b6a287a4775aa83bd103c",
+    "company": "Ethon",
+    "companyDomain": "ethon.ai",
+    "role": "Forward Deployed Engineer (US)",
+    "applyUrl": "https://www.landed.jobs/jobs/81cdec3f-27b4-413f-9daa-94d9d9cbc34b?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A81cdec3f-27b4-413f-9daa-94d9d9cbc34b",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "agentic workflows"
+    ],
+    "posted": "2026-12-09T08:55:12.165Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:1fe8d047-1c7d-4e43-baa2-8806d5c3c673",
+    "companyId": "company_bd5d527b3699b598b3374b94b81c4b5f",
+    "company": "Dayforce",
+    "companyDomain": "dayforce.com",
+    "role": "Principal Lead Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/1fe8d047-1c7d-4e43-baa2-8806d5c3c673?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A1fe8d047-1c7d-4e43-baa2-8806d5c3c673",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-12-09T06:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:f110ff48-214a-4e5c-8669-a512c3ff6890",
+    "companyId": "company_bd5d527b3699b598b3374b94b81c4b5f",
+    "company": "Dayforce",
+    "companyDomain": "dayforce.com",
+    "role": "Senior Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/f110ff48-214a-4e5c-8669-a512c3ff6890?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Af110ff48-214a-4e5c-8669-a512c3ff6890",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "AI Agents"
+    ],
+    "posted": "2026-12-09T06:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:0f9954b1-a00e-486e-879b-134b9d7b7a14",
+    "companyId": "company_ff3bb352df09189a0b8ed02a735dd8b6",
+    "company": "Interface",
+    "companyDomain": "theinterface.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/0f9954b1-a00e-486e-879b-134b9d7b7a14?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A0f9954b1-a00e-486e-879b-134b9d7b7a14",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
     ],
     "remote": "",
     "region": "us",
-    "family": "software_engineering",
-    "level": "entry",
+    "family": "developer_relations_solutions",
+    "level": "mid",
     "skills": [
-      "C++",
-      "Python",
-      "Rust",
-      "query planning & optimization",
-      "compilers",
-      "distributed analytical data processing systems",
-      "dynamic and static analysis of Python programs"
+      "Python"
     ],
-    "posted": "2026-11-10T22:00:30.671Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$500M valuation",
-      "Series A"
-    ]
+    "posted": "2026-12-09T03:16:29.545Z",
+    "companyTier": "C",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:4904982f-5f3d-405c-a227-ffb31166a1a5",
+    "companyId": "company_7fb94ba02129ec978e57e25414cabbd2",
+    "company": "CATHEXIS",
+    "companyDomain": "cathexiscorp.com",
+    "role": "Forward Deployed Team Lead (req-330)",
+    "applyUrl": "https://www.landed.jobs/jobs/4904982f-5f3d-405c-a227-ffb31166a1a5?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A4904982f-5f3d-405c-a227-ffb31166a1a5",
+    "location": "Redwood City, CA",
+    "locations": [
+      "Redwood City, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "AWS",
+      "Google Cloud",
+      "Azure"
+    ],
+    "posted": "2026-12-09T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:8812a7d8-389c-4e1c-8a87-4cb49ce4d21a",
@@ -4248,6 +5243,29 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:1680b7a5-3a0e-4236-a3e9-84449fa6574b",
+    "companyId": "company_2df312bb15071f184a9e284e5a527b6e",
+    "company": "Lunon",
+    "companyDomain": "lunon.ai",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/1680b7a5-3a0e-4236-a3e9-84449fa6574b?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A1680b7a5-3a0e-4236-a3e9-84449fa6574b",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "go",
+      "LLMs"
+    ],
+    "posted": "2026-12-03T07:58:18.026Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:0a19f552-55ce-47f2-a14f-f6270a594bf3",
     "companyId": "company_f08bb0b1a7010ebe542711c650f8b9bd",
     "company": "Bounteous",
@@ -4266,6 +5284,37 @@
       "retrieval-augmented generation"
     ],
     "posted": "2026-12-03T06:03:29.351Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:a5835b62-ef5b-48d2-b6e6-c91a772f7b57",
+    "companyId": "company_ece9ca81b225f09095c329a62d945bd4",
+    "company": "Alliance Laundry Systems",
+    "companyDomain": "alliancelaundry.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/a5835b62-ef5b-48d2-b6e6-c91a772f7b57?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Aa5835b62-ef5b-48d2-b6e6-c91a772f7b57",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "RESTful APIs",
+      "CI/CD",
+      "LLM",
+      "TypeScript",
+      "C#",
+      "React",
+      "AWS",
+      "Terraform",
+      "Salesforce",
+      "Docker"
+    ],
+    "posted": "2026-12-03T05:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -4373,6 +5422,32 @@
       "agentic systems"
     ],
     "posted": "2026-12-02T19:34:33.967Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:cee1a582-1d08-48e6-a6b4-b1c62af7829d",
+    "companyId": "company_4d0b039ec008755a3f59c4455da37752",
+    "company": "Provectus",
+    "companyDomain": "provectus.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/cee1a582-1d08-48e6-a6b4-b1c62af7829d?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Acee1a582-1d08-48e6-a6b4-b1c62af7829d",
+    "location": "New York City, NY +3",
+    "locations": [
+      "New York City, NY",
+      "New Jersey, NJ",
+      "Connecticut, CT",
+      "Pennsylvania, PA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-12-02T16:31:11.581Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -4528,6 +5603,85 @@
     ]
   },
   {
+    "dedupeKey": "job:b2839b4a-ba8d-4cc7-a55a-cd3d337c57c8",
+    "companyId": "company_4d0b039ec008755a3f59c4455da37752",
+    "company": "Provectus",
+    "companyDomain": "provectus.com",
+    "role": "Forward Deployed Engineer.",
+    "applyUrl": "https://www.landed.jobs/jobs/b2839b4a-ba8d-4cc7-a55a-cd3d337c57c8?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ab2839b4a-ba8d-4cc7-a55a-cd3d337c57c8",
+    "location": "New York City, NY +3",
+    "locations": [
+      "New York City, NY",
+      "New Jersey, NJ",
+      "Connecticut, CT",
+      "Pennsylvania, PA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-12-02T12:15:43.552Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:516db41e-31dc-4087-bbe3-f25d9d6c626b",
+    "companyId": "company_4d0b039ec008755a3f59c4455da37752",
+    "company": "Provectus",
+    "companyDomain": "provectus.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/516db41e-31dc-4087-bbe3-f25d9d6c626b?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A516db41e-31dc-4087-bbe3-f25d9d6c626b",
+    "location": "New York City, NY +4",
+    "locations": [
+      "New York City, NY",
+      "New Jersey, NJ",
+      "Connecticut, CT",
+      "Pennsylvania, PA",
+      "Brooklyn, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "staff",
+    "skills": [
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-12-02T12:14:47.836Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:de7c4320-69ea-4ef4-95c8-6126c274ae1b",
+    "companyId": "company_4d0b039ec008755a3f59c4455da37752",
+    "company": "Provectus",
+    "companyDomain": "provectus.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/de7c4320-69ea-4ef4-95c8-6126c274ae1b?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ade7c4320-69ea-4ef4-95c8-6126c274ae1b",
+    "location": "New York City, NY +3",
+    "locations": [
+      "New York City, NY",
+      "New Jersey, NJ",
+      "Connecticut, CT",
+      "Pennsylvania, PA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-12-02T12:12:53.866Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:e59339e5-4ed3-41c0-acbc-b4eb2759524e",
     "companyId": "company_9d47c61e702c0d6b9e8e35b898c55d77",
     "company": "Andreessen Horowitz",
@@ -4676,6 +5830,36 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:b0be9452-e9d3-4037-b8a6-444a63deb523",
+    "companyId": "company_cc819e62d9b7572528816c2acddc3c3c",
+    "company": "Indicium",
+    "companyDomain": "indicium.ai",
+    "role": "Senior AI SDLC Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/b0be9452-e9d3-4037-b8a6-444a63deb523?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ab0be9452-e9d3-4037-b8a6-444a63deb523",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "prompting",
+      "Python",
+      "TypeScript",
+      "Java",
+      "Go",
+      "CI/CD",
+      "Kubernetes",
+      "containers",
+      "agent orchestration"
+    ],
+    "posted": "2026-12-01T14:11:50.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:76fd0b21-3e13-43a7-a055-834a258619a6",
     "companyId": "company_f77a60531cb74a2ed2fc5af7bc70b580",
     "company": "WorldEngine AI",
@@ -4798,6 +5982,35 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:3e172c4a-1c3f-4f71-9ba8-1f32f06b6c13",
+    "companyId": "company_b164e95157de5e28414e567c026b312e",
+    "company": "Power Integrations",
+    "companyDomain": "power.com",
+    "role": "Enterprise AI Architect (Forward Deployed)",
+    "applyUrl": "https://www.landed.jobs/jobs/3e172c4a-1c3f-4f71-9ba8-1f32f06b6c13?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A3e172c4a-1c3f-4f71-9ba8-1f32f06b6c13",
+    "location": "San Jose, CA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "",
+    "skills": [
+      "Python",
+      "SQL",
+      "large language models",
+      "Databricks",
+      "AWS",
+      "Azure",
+      "computer vision",
+      "observability"
+    ],
+    "posted": "2026-12-01T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:aefdc45d-3091-4669-aafc-ff8d1d8f0c0a",
     "companyId": "company_17b14b76444559b4d534befc662f529d",
     "company": "Worldwide Clinical Trials Holdings, Inc.",
@@ -4819,6 +6032,37 @@
       "prompt engineering",
       "Python",
       "Vector Search"
+    ],
+    "posted": "2026-12-01T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c2f8b1f2-97d1-4e73-b332-9679dd80e39d",
+    "companyId": "company_78c1f40d0d262faedabe44caa7334e96",
+    "company": "Trafigura",
+    "companyDomain": "trafigura.com",
+    "role": "AI Forward Deployed Engineer - Commodity Trading",
+    "applyUrl": "https://www.landed.jobs/jobs/c2f8b1f2-97d1-4e73-b332-9679dd80e39d?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ac2f8b1f2-97d1-4e73-b332-9679dd80e39d",
+    "location": "Houston, TX",
+    "locations": [
+      "Houston, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [
+      "AI agents",
+      "Python",
+      "Java",
+      "C#",
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Angular",
+      "GraphQL",
+      "CI/CD"
     ],
     "posted": "2026-12-01T00:00:00.000Z",
     "companyTier": "U",
@@ -5043,29 +6287,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:aa877f91-d460-4863-bfd4-261098b503b7",
-    "companyId": "company_fe6f434566770ee60c7b2c0c455d655e",
-    "company": "NetApp",
-    "companyDomain": "netapp.com",
-    "role": "Forward Deployed Engineer, Agentic Product Management",
-    "applyUrl": "https://www.landed.jobs/jobs/aa877f91-d460-4863-bfd4-261098b503b7?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Aaa877f91-d460-4863-bfd4-261098b503b7",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "AI agents",
-      "LLMs"
-    ],
-    "posted": "2026-11-26T19:21:44.375Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:5b09ff84-7ec6-4fe2-9faf-e40e9cefc3be",
     "companyId": "company_0a195c73cfe40f6f25fac0a6ff7eae99",
     "company": "Exein",
@@ -5203,6 +6424,32 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:2e2c2895-95bc-4b7c-9738-3cbae7c00f73",
+    "companyId": "company_df60fecdd48c3a86836e9a681a5f8d61",
+    "company": "CareBridge (Elevance Health)",
+    "companyDomain": "carebridgehealth.com",
+    "role": "Engineer Lead FDE - Production and Enablement",
+    "applyUrl": "https://www.landed.jobs/jobs/2e2c2895-95bc-4b7c-9738-3cbae7c00f73?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A2e2c2895-95bc-4b7c-9738-3cbae7c00f73",
+    "location": "Atlanta, GA +2",
+    "locations": [
+      "Atlanta, GA",
+      "Indianapolis, IN",
+      "Mason, OH"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "AI tools proficiency",
+      "mentoring",
+      "troubleshooting"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:fdc5343a-2c0c-45e7-bfc8-ecb64acf8a1d",
     "companyId": "company_df60fecdd48c3a86836e9a681a5f8d61",
     "company": "CareBridge (Elevance Health)",
@@ -5222,6 +6469,30 @@
     "skills": [
       "CI/CD",
       "Docker"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:fe1de1a8-41df-40d8-9b03-e5e975edda1a",
+    "companyId": "company_df60fecdd48c3a86836e9a681a5f8d61",
+    "company": "CareBridge (Elevance Health)",
+    "companyDomain": "carebridgehealth.com",
+    "role": "Engineer Lead (FDE) - AI Assurance and Evaluations",
+    "applyUrl": "https://www.landed.jobs/jobs/fe1de1a8-41df-40d8-9b03-e5e975edda1a?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Afe1de1a8-41df-40d8-9b03-e5e975edda1a",
+    "location": "Atlanta, GA +2",
+    "locations": [
+      "Atlanta, GA",
+      "Indianapolis, IN",
+      "Mason, OH"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "SQL"
     ],
     "posted": "2026-11-25T00:00:00.000Z",
     "companyTier": "U",
@@ -5253,6 +6524,29 @@
     "companyBadges": [
       "Seed"
     ]
+  },
+  {
+    "dedupeKey": "job:b2926a05-80f8-4350-bad3-9a10c8c17c4d",
+    "companyId": "company_ea71ac88ab69fd3c70792cfa9fce8ba9",
+    "company": "Mount Thor",
+    "companyDomain": "mountthor.com",
+    "role": "Forward Deployed Engineer, Enterprise Inference",
+    "applyUrl": "https://www.landed.jobs/jobs/b2926a05-80f8-4350-bad3-9a10c8c17c4d?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ab2926a05-80f8-4350-bad3-9a10c8c17c4d",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "Rust",
+      "C++"
+    ],
+    "posted": "2026-11-24T16:25:42.012Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:a340407b-ddba-437d-a64a-9e75bc1a3607",
@@ -5381,6 +6675,32 @@
     "companyTier": "C",
     "companyBadges": [
       "Series B"
+    ]
+  },
+  {
+    "dedupeKey": "job:b48873ac-331e-42ae-b4d4-ddf4fd5beab3",
+    "companyId": "company_0a530e4ee5ec138d69166805f14e0e18",
+    "company": "Titan",
+    "companyDomain": "titanmsp.ai",
+    "role": "Member of Technical Staff, Forward Deployed",
+    "applyUrl": "https://www.landed.jobs/jobs/b48873ac-331e-42ae-b4d4-ddf4fd5beab3?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ab48873ac-331e-42ae-b4d4-ddf4fd5beab3",
+    "location": "New York City, NY · San Francisco, CA",
+    "locations": [
+      "New York City, NY",
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "AI agents",
+      "observability"
+    ],
+    "posted": "2026-11-23T21:46:06.159Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series A"
     ]
   },
   {
@@ -5655,28 +6975,6 @@
     ]
   },
   {
-    "dedupeKey": "job:43f28378-e5fa-4f5c-9edc-f90ec3792f31",
-    "companyId": "company_af62d4efeca46f69e55dd536a9dfa0d8",
-    "company": "Elph",
-    "companyDomain": "elph.com",
-    "role": "Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/43f28378-e5fa-4f5c-9edc-f90ec3792f31?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A43f28378-e5fa-4f5c-9edc-f90ec3792f31",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-19T17:08:18.056Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Seed"
-    ]
-  },
-  {
     "dedupeKey": "job:f065ad3b-cf52-4025-8efb-b3ff742dac22",
     "companyId": "company_3d6784304f11c79dc8d963e0cfb84db4",
     "company": "Northwood Space",
@@ -5725,6 +7023,59 @@
     ]
   },
   {
+    "dedupeKey": "job:d8346c4c-9eff-45e9-97c0-b2f7cf276dc9",
+    "companyId": "company_dea7169269cd35ead35d282702880095",
+    "company": "AVEVA",
+    "companyDomain": "aveva.com",
+    "role": "Forward Deployed Solution Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/d8346c4c-9eff-45e9-97c0-b2f7cf276dc9?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ad8346c4c-9eff-45e9-97c0-b2f7cf276dc9",
+    "location": "Lake Forest, CA",
+    "locations": [
+      "Lake Forest, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "AI Agents"
+    ],
+    "posted": "2026-11-19T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:f2a9f14b-2bcf-4286-b115-90f620be9c77",
+    "companyId": "company_cd9e59f55bc83154199e9cb944073b4a",
+    "company": "MetaPhase",
+    "companyDomain": "metaphaseconsulting.com",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/f2a9f14b-2bcf-4286-b115-90f620be9c77?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Af2a9f14b-2bcf-4286-b115-90f620be9c77",
+    "location": "Reston, VA",
+    "locations": [
+      "Reston, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "AI agents",
+      "Azure",
+      "containers",
+      "CI/CD",
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "Java",
+      "C#",
+      "SQL"
+    ],
+    "posted": "2026-11-19T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:92f19927-b66a-4059-b4af-9fb91b588597",
     "companyId": "company_b1dc0e5b2ae8df72a7ed6911e54561fd",
     "company": "Exiger",
@@ -5768,28 +7119,6 @@
     "posted": "2026-11-18T20:44:46.000Z",
     "companyTier": "U",
     "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:9ac00f4e-8605-4ae8-a250-8b32be4974e4",
-    "companyId": "company_af62d4efeca46f69e55dd536a9dfa0d8",
-    "company": "Elph",
-    "companyDomain": "elph.com",
-    "role": "Forward Deployed Engineering Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/9ac00f4e-8605-4ae8-a250-8b32be4974e4?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A9ac00f4e-8605-4ae8-a250-8b32be4974e4",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-18T20:30:35.899Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Seed"
-    ]
   },
   {
     "dedupeKey": "job:6b595307-9f1b-4063-a080-9da3769390ef",
@@ -5891,28 +7220,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:93796c40-094c-408c-b750-131587801273",
-    "companyId": "company_d19e646d6396b2d55483b9ef18c88f69",
-    "company": "GrayMatter Robotics",
-    "companyDomain": "graymatter-robotics.com",
-    "role": "Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/93796c40-094c-408c-b750-131587801273?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A93796c40-094c-408c-b750-131587801273",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-18T01:38:10.272Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ]
-  },
-  {
     "dedupeKey": "job:2a5160e9-b5e7-4788-94d6-0a43d686aa19",
     "companyId": "company_c551da3aca42dadb621a4a0e29b7685d",
     "company": "Ascertain",
@@ -5934,32 +7241,6 @@
       "LLMs"
     ],
     "posted": "2026-11-17T21:29:31.023Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:b48873ac-331e-42ae-b4d4-ddf4fd5beab3",
-    "companyId": "company_0a530e4ee5ec138d69166805f14e0e18",
-    "company": "Titan",
-    "companyDomain": "titanmsp.ai",
-    "role": "Member of Technical Staff, Forward Deployed",
-    "applyUrl": "https://www.landed.jobs/jobs/b48873ac-331e-42ae-b4d4-ddf4fd5beab3?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ab48873ac-331e-42ae-b4d4-ddf4fd5beab3",
-    "location": "New York City, NY · San Francisco, CA",
-    "locations": [
-      "New York City, NY",
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "AI agents",
-      "observability"
-    ],
-    "posted": "2026-11-17T18:37:05.194Z",
     "companyTier": "C",
     "companyBadges": [
       "Series A"
@@ -6446,28 +7727,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:d8346c4c-9eff-45e9-97c0-b2f7cf276dc9",
-    "companyId": "company_dea7169269cd35ead35d282702880095",
-    "company": "AVEVA",
-    "companyDomain": "aveva.com",
-    "role": "Forward Deployed Solution Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/d8346c4c-9eff-45e9-97c0-b2f7cf276dc9?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ad8346c4c-9eff-45e9-97c0-b2f7cf276dc9",
-    "location": "Lake Forest, CA",
-    "locations": [
-      "Lake Forest, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "AI Agents"
-    ],
-    "posted": "2026-11-13T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:34fae967-8303-4d20-8719-05cf851d734c",
     "companyId": "company_0bf72c15673a803c13731ab1caaaf449",
     "company": "Banyan Software",
@@ -6581,6 +7840,26 @@
     ]
   },
   {
+    "dedupeKey": "job:605e8af9-1bd6-499a-8c34-8c457cd25748",
+    "companyId": "company_3a49a428a7b65348f5fc968ab3d2e5b7",
+    "company": "Valkryn",
+    "companyDomain": "valkryn.co",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/605e8af9-1bd6-499a-8c34-8c457cd25748?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A605e8af9-1bd6-499a-8c34-8c457cd25748",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [],
+    "posted": "2026-11-12T09:57:00.290Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:0691b9fa-3cc7-4e95-8752-70ef890cd7fb",
     "companyId": "company_726eee4eaed8b95523b5c99b0e25a7a1",
     "company": "TypeSafe AI",
@@ -6602,6 +7881,37 @@
     "companyTier": "C",
     "companyBadges": [
       "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:ab80ec16-9e2c-46e1-bab1-99f7707eb1ae",
+    "companyId": "company_24518088d9929534199e88eb0d2a46cc",
+    "company": "Analog Devices",
+    "companyDomain": "analog.com",
+    "role": "Principal Forward Deployed Engineer, Enterprise AI Productivity",
+    "applyUrl": "https://www.landed.jobs/jobs/ab80ec16-9e2c-46e1-bab1-99f7707eb1ae?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Aab80ec16-9e2c-46e1-bab1-99f7707eb1ae",
+    "location": "Dallas, TX · San Jose, CA",
+    "locations": [
+      "Dallas, TX",
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [
+      "product strategy",
+      "agentic systems",
+      "LLMs",
+      "RAG",
+      "observability",
+      "AWS"
+    ],
+    "posted": "2026-11-12T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "Public"
     ]
   },
   {
@@ -6685,6 +7995,32 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:fa4e83bd-343f-4366-84f2-153494ea8bdf",
+    "companyId": "company_3cbb86390559ca50940d2e2d1c8a9632",
+    "company": "Judi Health",
+    "companyDomain": "judi.health",
+    "role": "Forward Deployed Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/fa4e83bd-343f-4366-84f2-153494ea8bdf?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Afa4e83bd-343f-4366-84f2-153494ea8bdf",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "AI agents",
+      "large language models"
+    ],
+    "posted": "2026-11-11T19:52:07.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp FinTech 50",
+      "$3.3B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:a52515b1-9792-486d-a969-5c5194883564",
     "companyId": "company_a1adb09bbb291eae106577a4d260b1ba",
     "company": "Turing AI Cultures GmbH",
@@ -6709,6 +8045,29 @@
     "companyTier": "C",
     "companyBadges": [
       "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:7cc0b8b3-7b40-4be9-a0ac-877901c0dad8",
+    "companyId": "company_37af3fd55de19c5ed0c5e4674070701e",
+    "company": "Axon",
+    "companyDomain": "axon.com",
+    "role": "Software Engineering Manager, Forward Deployed Engineering",
+    "applyUrl": "https://www.landed.jobs/jobs/7cc0b8b3-7b40-4be9-a0ac-877901c0dad8?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A7cc0b8b3-7b40-4be9-a0ac-877901c0dad8",
+    "location": "Sterling, VA",
+    "locations": [
+      "Sterling, VA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-11T14:16:26.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Remote 200",
+      "$42.5B valuation"
     ]
   },
   {
@@ -6797,1401 +8156,5 @@
     "posted": "2026-11-11T02:07:57.497Z",
     "companyTier": "U",
     "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:cd8f6548-09bc-47c7-9ad6-716e7e856525",
-    "companyId": "company_81f31273a665f6855c66309dbb18d69e",
-    "company": "Obin AI",
-    "companyDomain": "obin.ai",
-    "role": "Forward Deployed AI Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/cd8f6548-09bc-47c7-9ad6-716e7e856525?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Acd8f6548-09bc-47c7-9ad6-716e7e856525",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "LLM",
-      "RAG",
-      "Python"
-    ],
-    "posted": "2026-11-10T20:14:33.597Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:65e80bf3-5f97-4084-85ca-0fbf41a52179",
-    "companyId": "company_d131773e26c9ae2b8b7f5c28671a332a",
-    "company": "Accrete",
-    "companyDomain": "accrete.ai",
-    "role": "Forward Deployed Engineer (TS/SCI)",
-    "applyUrl": "https://www.landed.jobs/jobs/65e80bf3-5f97-4084-85ca-0fbf41a52179?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A65e80bf3-5f97-4084-85ca-0fbf41a52179",
-    "location": "Colorado Springs, CO",
-    "locations": [
-      "Colorado Springs, CO"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "TS",
-      "Python",
-      "SQL",
-      "prompt engineering"
-    ],
-    "posted": "2026-11-10T17:54:42.114Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:90c536d9-fa62-4cf4-81d4-ba51c9aecd13",
-    "companyId": "company_7ff3e61ca092d1a383060bb8f3f29404",
-    "company": "Endex",
-    "companyDomain": "endex.ai",
-    "role": "Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/90c536d9-fa62-4cf4-81d4-ba51c9aecd13?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A90c536d9-fa62-4cf4-81d4-ba51c9aecd13",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "AI agents",
-      "observability",
-      "Python",
-      "TypeScript",
-      "js"
-    ],
-    "posted": "2026-11-10T17:17:34.333Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:fd24bdbd-671c-48bd-ab09-a57ef06452ac",
-    "companyId": "company_4025b850d59a1e25bafd6ff9c01a6522",
-    "company": "AHEAD",
-    "companyDomain": "ahead.com",
-    "role": "Senior Forward Deployed Engineer, AI Security",
-    "applyUrl": "https://www.landed.jobs/jobs/fd24bdbd-671c-48bd-ab09-a57ef06452ac?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Afd24bdbd-671c-48bd-ab09-a57ef06452ac",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "LLM",
-      "agentic workflows",
-      "observability",
-      "AWS",
-      "Azure",
-      "Python"
-    ],
-    "posted": "2026-11-10T15:06:24.960Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:496fd87e-197a-40b6-bbb0-4faadbe5a155",
-    "companyId": "company_384a2016d676d766eb3569895f5b0373",
-    "company": "Hiflylabs",
-    "companyDomain": "hiflylabs.com",
-    "role": "Solution Architect/Forward Deployed Engineer (AI & Data Web Applications)_Contractor",
-    "applyUrl": "https://www.landed.jobs/jobs/496fd87e-197a-40b6-bbb0-4faadbe5a155?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A496fd87e-197a-40b6-bbb0-4faadbe5a155",
-    "location": "Jersey City, NJ",
-    "locations": [
-      "Jersey City, NJ"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Databricks",
-      "LLMs",
-      "vector search",
-      "RAG",
-      "AI agents",
-      "model serving",
-      "Python",
-      "React",
-      "Angular",
-      "CI/CD",
-      "distributed systems",
-      "Docker"
-    ],
-    "posted": "2026-11-10T11:47:13.646Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:78a59579-ea7b-4ca4-b059-0c3951800339",
-    "companyId": "company_2bf61824f7a22498b47ccbea64b5c93b",
-    "company": "Pika",
-    "companyDomain": "pika.art",
-    "role": "Forward Deployed Engineer, Applied AI",
-    "applyUrl": "https://www.landed.jobs/jobs/78a59579-ea7b-4ca4-b059-0c3951800339?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A78a59579-ea7b-4ca4-b059-0c3951800339",
-    "location": "Palo Alto, CA",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "fine-tuning"
-    ],
-    "posted": "2026-11-10T02:23:17.731Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:c3be15ee-7cda-4661-9087-00211b9ffb87",
-    "companyId": "company_97dabf705555b18b239ad8819ca20667",
-    "company": "David AI",
-    "companyDomain": "withdavid.ai",
-    "role": "Forward Deployed Engineer, Production",
-    "applyUrl": "https://www.landed.jobs/jobs/c3be15ee-7cda-4661-9087-00211b9ffb87?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ac3be15ee-7cda-4661-9087-00211b9ffb87",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-10T00:23:56.476Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC S24",
-      "$500M valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:360492b2-da7a-44e4-87aa-1548597462c6",
-    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
-    "company": "Cisco",
-    "companyDomain": "cisco.com",
-    "role": "Senior Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/360492b2-da7a-44e4-87aa-1548597462c6?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A360492b2-da7a-44e4-87aa-1548597462c6",
-    "location": "Washington, D.C., DC",
-    "locations": [
-      "Washington, D.C., DC"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Java",
-      "distributed systems",
-      "LLM",
-      "Kubernetes",
-      "observability"
-    ],
-    "posted": "2026-11-10T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:6721605b-d72d-4b1d-8aa5-7cd50b3631ed",
-    "companyId": "company_1d67bbc9737b3cd194e4b9fa31509887",
-    "company": "Workday",
-    "companyDomain": "workday.com",
-    "role": "Senior/Principal Forward Deployed Engineer, AI Products",
-    "applyUrl": "https://www.landed.jobs/jobs/6721605b-d72d-4b1d-8aa5-7cd50b3631ed?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A6721605b-d72d-4b1d-8aa5-7cd50b3631ed",
-    "location": "Pleasanton, CA +3",
-    "locations": [
-      "Pleasanton, CA",
-      "Atlanta, GA",
-      "Vancouver, Canada",
-      "Boulder, CO"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "principal",
-    "skills": [],
-    "posted": "2026-11-10T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$39.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:ee98644b-82a0-41f6-b389-ddcff34965cb",
-    "companyId": "company_f7681a4176c5efc97ba5c6e90eacf91d",
-    "company": "Micron",
-    "companyDomain": "micron.com",
-    "role": "Director, ITP AI Forward Deployed Engineering (FDE)",
-    "applyUrl": "https://www.landed.jobs/jobs/ee98644b-82a0-41f6-b389-ddcff34965cb?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Aee98644b-82a0-41f6-b389-ddcff34965cb",
-    "location": "Richardson, TX",
-    "locations": [
-      "Richardson, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [
-      "AI agents",
-      "observability"
-    ],
-    "posted": "2026-11-10T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$930B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:753ad5a8-40cc-465f-998c-5a372ff6a95d",
-    "companyId": "company_b2cec97c4ab2309797bf15de3b70179f",
-    "company": "Sentry",
-    "companyDomain": "sentry.io",
-    "role": "Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/753ad5a8-40cc-465f-998c-5a372ff6a95d?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A753ad5a8-40cc-465f-998c-5a372ff6a95d",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "Python",
-      "JavaScript",
-      "Java",
-      ".NET",
-      "Ruby",
-      "PHP",
-      "React",
-      "React Native",
-      "observability"
-    ],
-    "posted": "2026-11-09T23:18:07.306Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$3B valuation",
-      "Series E"
-    ]
-  },
-  {
-    "dedupeKey": "job:5a94a714-d0df-4525-828f-eb35c488f38a",
-    "companyId": "company_744f959cb027646dadd770a0d249a122",
-    "company": "IFS",
-    "companyDomain": "ifs.com",
-    "role": "Forward deployed engineer - M&A group",
-    "applyUrl": "https://www.landed.jobs/jobs/5a94a714-d0df-4525-828f-eb35c488f38a?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A5a94a714-d0df-4525-828f-eb35c488f38a",
-    "location": "Itasca, IL",
-    "locations": [
-      "Itasca, IL"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "LLM",
-      "Databricks",
-      "Salesforce",
-      "HubSpot",
-      "Azure",
-      "Terraform"
-    ],
-    "posted": "2026-11-09T22:30:41.371Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "$16.4B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:68dd43c9-fdda-45b2-8bfe-31dca2df73c0",
-    "companyId": "company_0a6425f65276873f476757da641dd086",
-    "company": "Tonic.ai",
-    "companyDomain": "tonic.ai",
-    "role": "Forward Deployed Engineer, Data De-Identification (Co-op)",
-    "applyUrl": "https://www.landed.jobs/jobs/68dd43c9-fdda-45b2-8bfe-31dca2df73c0?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A68dd43c9-fdda-45b2-8bfe-31dca2df73c0",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Remote"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "intern",
-    "skills": [
-      "Python",
-      "SQL",
-      "PyTorch"
-    ],
-    "posted": "2026-11-09T17:44:20.594Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:ab4c91e5-15ec-4e8a-a8ba-ee1f0fca9c93",
-    "companyId": "company_deb88632f3d16757ca82911827eceb3c",
-    "company": "Quadric",
-    "companyDomain": "quadric.io",
-    "role": "Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/ab4c91e5-15ec-4e8a-a8ba-ee1f0fca9c93?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Aab4c91e5-15ec-4e8a-a8ba-ee1f0fca9c93",
-    "location": "Burlingame, CA",
-    "locations": [
-      "Burlingame, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "Strong C++ and Python",
-      "Systems-level performance intuition",
-      "agentic dev tooling (Claude Code, MCP)"
-    ],
-    "posted": "2026-11-09T17:21:30.886Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:dc771fd6-142c-4528-8ad9-dcd707574743",
-    "companyId": "company_eb00ba17fb15cd58d914b4203bd59a27",
-    "company": "Snowplow",
-    "companyDomain": "snowplow.io",
-    "role": "Forward Deployed Engineer, Applied AI",
-    "applyUrl": "https://www.landed.jobs/jobs/dc771fd6-142c-4528-8ad9-dcd707574743?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Adc771fd6-142c-4528-8ad9-dcd707574743",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Massachusetts, MA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-09T10:53:22.529Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:95f7014e-4ac7-4f6c-8027-c6a56ca736ed",
-    "companyId": "company_aac3183e909e96278f5b3f0888aaabcc",
-    "company": "Odyssey",
-    "companyDomain": "odyssey.ml",
-    "role": "Member of Technical Staff, Forward Deployed Machine Learning Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/95f7014e-4ac7-4f6c-8027-c6a56ca736ed?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A95f7014e-4ac7-4f6c-8027-c6a56ca736ed",
-    "location": "Palo Alto, CA · Zürich, Switzerland",
-    "locations": [
-      "Palo Alto, CA",
-      "Zürich, Switzerland"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "staff",
-    "skills": [
-      "fine-tuning",
-      "inference optimization",
-      "computer vision"
-    ],
-    "posted": "2026-11-09T04:52:46.763Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$1.4B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:378f2b9f-7cdd-4612-a798-ac3f90a8d592",
-    "companyId": "company_d2df6e8a4ab3e118a8777b97ade0ba94",
-    "company": "Mastercard",
-    "companyDomain": "mastercard.com",
-    "role": "Manager, Forward-Deployed AI Engineer — AI Mobilization & Transformation",
-    "applyUrl": "https://www.landed.jobs/jobs/378f2b9f-7cdd-4612-a798-ac3f90a8d592?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A378f2b9f-7cdd-4612-a798-ac3f90a8d592",
-    "location": "Purchase, NY +2",
-    "locations": [
-      "Purchase, NY",
-      "Arlington, VA",
-      "Atlanta, GA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "LLMs",
-      "RAG",
-      "Azure"
-    ],
-    "posted": "2026-11-09T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:b7f3379d-0ec3-4b58-9953-9d409548e02b",
-    "companyId": "company_ee809967254d3e0a72e623eecbcb8f74",
-    "company": "EverCommerce",
-    "companyDomain": "evercommerce.com",
-    "role": "EverHealth - Lead Forward Deployed Engineer (Remote, US)",
-    "applyUrl": "https://www.landed.jobs/jobs/b7f3379d-0ec3-4b58-9953-9d409548e02b?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ab7f3379d-0ec3-4b58-9953-9d409548e02b",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "staff",
-    "skills": [
-      "AI agents",
-      "AWS",
-      "SOC 2"
-    ],
-    "posted": "2026-11-09T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2.2B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:decfa693-1a8b-4323-8a58-5fb4fa048a3a",
-    "companyId": "company_1d67bbc9737b3cd194e4b9fa31509887",
-    "company": "Workday",
-    "companyDomain": "workday.com",
-    "role": "Prinicipal Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/decfa693-1a8b-4323-8a58-5fb4fa048a3a?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Adecfa693-1a8b-4323-8a58-5fb4fa048a3a",
-    "location": "Pleasanton, CA",
-    "locations": [
-      "Pleasanton, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "principal",
-    "skills": [
-      "AI agents",
-      "Python",
-      "Java",
-      "REST APIs"
-    ],
-    "posted": "2026-11-09T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$39.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:e11a3097-a306-4f8b-8036-b1600b321fcc",
-    "companyId": "company_6268792d1010ee198befb473acab3907",
-    "company": "Salesforce",
-    "companyDomain": "salesforce.com",
-    "role": "Forward Deployed Engineer Specialists (FDE) (Mid/Senior Level)",
-    "applyUrl": "https://www.landed.jobs/jobs/e11a3097-a306-4f8b-8036-b1600b321fcc?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ae11a3097-a306-4f8b-8036-b1600b321fcc",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "go",
-      "Salesforce",
-      "AI agents"
-    ],
-    "posted": "2026-11-09T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$151B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:dae5bcb3-9328-414e-8cf5-3b16c3d52d08",
-    "companyId": "company_98db28a94a21db2426a50d56879c0ce4",
-    "company": "Revin",
-    "companyDomain": "revin.ai",
-    "role": "Forward Deployed Engineer — Conversational Agents",
-    "applyUrl": "https://www.landed.jobs/jobs/dae5bcb3-9328-414e-8cf5-3b16c3d52d08?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Adae5bcb3-9328-414e-8cf5-3b16c3d52d08",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "prompting",
-      "Python",
-      "SQL"
-    ],
-    "posted": "2026-11-06T22:27:15.990Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:6f0ea761-69bb-4db1-b86b-ba444aa0ae53",
-    "companyId": "company_f08bb0b1a7010ebe542711c650f8b9bd",
-    "company": "Bounteous",
-    "companyDomain": "bounteous.com",
-    "role": "Lead Forward Deployed Engineer (FDE)",
-    "applyUrl": "https://www.landed.jobs/jobs/6f0ea761-69bb-4db1-b86b-ba444aa0ae53?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A6f0ea761-69bb-4db1-b86b-ba444aa0ae53",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "staff",
-    "skills": [
-      "retrieval-augmented generation"
-    ],
-    "posted": "2026-11-06T22:27:14.069Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:59c15f6e-ecc7-49be-a3d0-30063367e41c",
-    "companyId": "company_ae6f21df3bf2b50e76cc9758dc9d7f8e",
-    "company": "Monte Carlo",
-    "companyDomain": "montecarlodata.com",
-    "role": "Applied Forward Deployed Engineer (Post-Sales)",
-    "applyUrl": "https://www.landed.jobs/jobs/59c15f6e-ecc7-49be-a3d0-30063367e41c?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A59c15f6e-ecc7-49be-a3d0-30063367e41c",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "SQL",
-      "go",
-      "Snowflake",
-      "Databricks",
-      "REST APIs",
-      "Airflow",
-      "dbt",
-      "observability",
-      "Looker",
-      "Salesforce"
-    ],
-    "posted": "2026-11-06T20:08:47.853Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$1.6B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:03dda1fe-fcfe-4b32-9b5f-d61bdc650013",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Forward Deployed Engineer (FDE), Life Sciences - SF",
-    "applyUrl": "https://www.landed.jobs/jobs/03dda1fe-fcfe-4b32-9b5f-d61bdc650013?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A03dda1fe-fcfe-4b32-9b5f-d61bdc650013",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-06T19:30:26.079Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:97f0f0fb-bfc0-49a3-8f63-832a394d9dcb",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Forward Deployed Engineer (FDE), Life Sciences - NYC",
-    "applyUrl": "https://www.landed.jobs/jobs/97f0f0fb-bfc0-49a3-8f63-832a394d9dcb?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A97f0f0fb-bfc0-49a3-8f63-832a394d9dcb",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-06T19:30:22.727Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:6716b576-ceda-4098-a9a4-9e0e5c2927e9",
-    "companyId": "company_d2aecaa5030ca253fe5f107e13cdc2ce",
-    "company": "DigiCert",
-    "companyDomain": "digicert.com",
-    "role": "Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/6716b576-ceda-4098-a9a4-9e0e5c2927e9?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A6716b576-ceda-4098-a9a4-9e0e5c2927e9",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "observability",
-      "Databricks",
-      "Salesforce"
-    ],
-    "posted": "2026-11-06T19:24:06.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:5acaf731-53b4-4a26-93b1-df29d96a37a5",
-    "companyId": "company_df9ba8c57b8c27950e198c6adda0f187",
-    "company": "monday.com",
-    "companyDomain": "monday.com",
-    "role": "Forward Deployed Consultant (Open to Senior Level)",
-    "applyUrl": "https://www.landed.jobs/jobs/5acaf731-53b4-4a26-93b1-df29d96a37a5?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A5acaf731-53b4-4a26-93b1-df29d96a37a5",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "agentic workflows"
-    ],
-    "posted": "2026-11-06T19:22:28.852Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:30e30e6a-e196-4509-9a6c-6604c8ec5252",
-    "companyId": "company_cc30c7ca12563571fed91f8446e1262d",
-    "company": "Globality",
-    "companyDomain": "globality.com",
-    "role": "Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/30e30e6a-e196-4509-9a6c-6604c8ec5252?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A30e30e6a-e196-4509-9a6c-6604c8ec5252",
-    "location": "Palo Alto, CA",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "LLM",
-      "Python",
-      "TypeScript",
-      "SQL",
-      "CI/CD",
-      "REST APIs",
-      "AWS",
-      "Azure",
-      "agent orchestration"
-    ],
-    "posted": "2026-11-06T18:46:02.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "$1B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:aa0d813b-d49f-4fb8-b251-76bda9a705bc",
-    "companyId": "company_6604a575d368e98661b02f787f01d6ef",
-    "company": "8am",
-    "companyDomain": "8am.com",
-    "role": "Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/aa0d813b-d49f-4fb8-b251-76bda9a705bc?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Aaa0d813b-d49f-4fb8-b251-76bda9a705bc",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "agentic systems",
-      "product discovery",
-      "RAG",
-      "Python",
-      "TypeScript",
-      "SQL",
-      "AWS",
-      "Azure",
-      "CI/CD",
-      "observability"
-    ],
-    "posted": "2026-11-06T16:38:27.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:0f5b9bfe-8f94-4322-835a-e9528c9b21d2",
-    "companyId": "company_1d67bbc9737b3cd194e4b9fa31509887",
-    "company": "Workday",
-    "companyDomain": "workday.com",
-    "role": "Senior Manager, Forward Deployed Engineering",
-    "applyUrl": "https://www.landed.jobs/jobs/0f5b9bfe-8f94-4322-835a-e9528c9b21d2?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A0f5b9bfe-8f94-4322-835a-e9528c9b21d2",
-    "location": "Pleasanton, CA",
-    "locations": [
-      "Pleasanton, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-06T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$39.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:1c81dade-4285-4865-8307-f88a02564583",
-    "companyId": "company_1d67bbc9737b3cd194e4b9fa31509887",
-    "company": "Workday",
-    "companyDomain": "workday.com",
-    "role": "Senior Forward Deployed Engineer (FDE)",
-    "applyUrl": "https://www.landed.jobs/jobs/1c81dade-4285-4865-8307-f88a02564583?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A1c81dade-4285-4865-8307-f88a02564583",
-    "location": "Pleasanton, CA",
-    "locations": [
-      "Pleasanton, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "AI agents",
-      "Python",
-      "Java",
-      "REST APIs"
-    ],
-    "posted": "2026-11-06T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$39.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:d59e7bae-7b25-4aec-8ac7-bc41224187d9",
-    "companyId": "company_a4f8cf60c3195c5410cb84a76dc7b2fe",
-    "company": "Creative Chaos",
-    "companyDomain": "creativechaos.co",
-    "role": "Forward-Deployed Full-stack Engineer (React+Node)",
-    "applyUrl": "https://www.landed.jobs/jobs/d59e7bae-7b25-4aec-8ac7-bc41224187d9?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Ad59e7bae-7b25-4aec-8ac7-bc41224187d9",
-    "location": "Dallas, TX +2",
-    "locations": [
-      "Dallas, TX",
-      "Cincinnati, OH",
-      "Waltham, MA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "js",
-      "SQL",
-      "React",
-      "LLMs",
-      "prompting",
-      "dbt",
-      "Snowflake"
-    ],
-    "posted": "2026-11-06T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:99c4e16c-213c-4ff6-b9c4-a9ede04e9635",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Forward Deployed Engineer (FDE), Cyber - SF",
-    "applyUrl": "https://www.landed.jobs/jobs/99c4e16c-213c-4ff6-b9c4-a9ede04e9635?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A99c4e16c-213c-4ff6-b9c4-a9ede04e9635",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "software engineering",
-      "security engineering",
-      "CI/CD pipelines",
-      "AI agents"
-    ],
-    "posted": "2026-11-05T23:48:58.284Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:ceead7f5-42b9-4e6e-ae9d-14b8dba73de0",
-    "companyId": "company_c3e5daa6f9d889f659b1f63836a5db0e",
-    "company": "Ajax",
-    "companyDomain": "joinajax.com",
-    "role": "Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/ceead7f5-42b9-4e6e-ae9d-14b8dba73de0?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Aceead7f5-42b9-4e6e-ae9d-14b8dba73de0",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-11-05T21:50:02.975Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:dd84e007-975b-4e2b-b75c-167283e50409",
-    "companyId": "company_505aadec12321d72d448e7366c49ab96",
-    "company": "Databricks",
-    "companyDomain": "databricks.com",
-    "role": "Staff Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/dd84e007-975b-4e2b-b75c-167283e50409?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Add84e007-975b-4e2b-b75c-167283e50409",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Virginia, South Africa"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "AWS",
-      "Azure",
-      "GCP",
-      "Apache Spark",
-      "MLOps",
-      "ML/AI models",
-      "AI APIs"
-    ],
-    "posted": "2026-11-05T20:42:57.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$190B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:ed868b99-d00d-4912-9909-03e4eb52da83",
-    "companyId": "company_3888d5e251c520e1b0aca69040b202d8",
-    "company": "Belisar",
-    "companyDomain": "belisar.com",
-    "role": "Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/ed868b99-d00d-4912-9909-03e4eb52da83?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Aed868b99-d00d-4912-9909-03e4eb52da83",
-    "location": "Washington, D.C., DC · Boston, MA",
-    "locations": [
-      "Washington, D.C., DC",
-      "Boston, MA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "Python",
-      "Java",
-      "Go"
-    ],
-    "posted": "2026-11-05T19:47:54.816Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:54c2f6ae-1485-4dbd-88a5-1a6f6ef4c9c6",
-    "companyId": "company_836ffd48c7b0e62aeefda44a2ffcbb1c",
-    "company": "Anduril Industries",
-    "companyDomain": "anduril.com",
-    "role": "Forward Deployed Software Engineer, JBLM (Active Clearance)",
-    "applyUrl": "https://www.landed.jobs/jobs/54c2f6ae-1485-4dbd-88a5-1a6f6ef4c9c6?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A54c2f6ae-1485-4dbd-88a5-1a6f6ef4c9c6",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Tacoma, WA",
-      "Costa Mesa, CA",
-      "Honolulu, HI",
-      "Seattle, WA",
-      "Washington, D.C., DC"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "data processing and analysis",
-      "distributed systems",
-      "networking",
-      "version control",
-      "CICD systems"
-    ],
-    "posted": "2026-11-05T16:58:33.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$61B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:82315600-8787-4b1d-a1ab-78554862748b",
-    "companyId": "company_52d12d9e5f44b4eac2e9d1f13668b03d",
-    "company": "Tenex",
-    "companyDomain": "tenex.co",
-    "role": "Engineering Manager, Forward Deployed Engineering",
-    "applyUrl": "https://www.landed.jobs/jobs/82315600-8787-4b1d-a1ab-78554862748b?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A82315600-8787-4b1d-a1ab-78554862748b",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "go",
-      "LLMs"
-    ],
-    "posted": "2026-11-05T15:53:04.046Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:0f42f60e-a543-46b1-8d99-0267f8bee435",
-    "companyId": "company_2a7dba507b543faa844321ae6998a408",
-    "company": "Twenty",
-    "companyDomain": "twenty.com",
-    "role": "Forward Deployed Software Engineer - TS/SCI (CI Poly)",
-    "applyUrl": "https://www.landed.jobs/jobs/0f42f60e-a543-46b1-8d99-0267f8bee435?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A0f42f60e-a543-46b1-8d99-0267f8bee435",
-    "location": "Fort Meade, MD",
-    "locations": [
-      "Fort Meade, MD"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "Go",
-      "Python",
-      "TypeScript",
-      "ETL/ELT pipelines",
-      "Airflow",
-      "SQL",
-      "LLM-backed application features",
-      "Grafana",
-      "Kafka",
-      "LGTM stack"
-    ],
-    "posted": "2026-11-05T15:27:40.515Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC S23",
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:79faebaa-02ad-4e64-9e74-51a02a70a31c",
-    "companyId": "company_698734799c2080426ec5524a7ede1cbe",
-    "company": "Camunda",
-    "companyDomain": "camunda.com",
-    "role": "Senior Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/79faebaa-02ad-4e64-9e74-51a02a70a31c?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A79faebaa-02ad-4e64-9e74-51a02a70a31c",
-    "location": "🌐 Remote (US, Canada)",
-    "locations": [
-      "US",
-      "Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Java",
-      "React",
-      "prompt engineering",
-      "agent testing"
-    ],
-    "posted": "2026-11-05T15:13:37.503Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:9d371109-ecef-4685-8c01-8b833d5ca3c3",
-    "companyId": "company_0bf72c15673a803c13731ab1caaaf449",
-    "company": "Banyan Software",
-    "companyDomain": "banyansoftware.com",
-    "role": "Forward Deployed Engineer - Applied AI",
-    "applyUrl": "https://www.landed.jobs/jobs/9d371109-ecef-4685-8c01-8b833d5ca3c3?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A9d371109-ecef-4685-8c01-8b833d5ca3c3",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "LLM integrations",
-      "SQL",
-      "REST API",
-      "webhooks",
-      "OpenAI",
-      "Anthropic",
-      "Azure OpenAI"
-    ],
-    "posted": "2026-11-05T14:16:25.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:460cce23-057f-4254-bb29-3166aad44a43",
-    "companyId": "company_bd1143ebea631cb5e885f5705a8713d4",
-    "company": "ProSights",
-    "companyDomain": "prosights.co",
-    "role": "Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/460cce23-057f-4254-bb29-3166aad44a43?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A460cce23-057f-4254-bb29-3166aad44a43",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "TypeScript",
-      "React",
-      "Node.js",
-      "API",
-      "database",
-      "Python",
-      "SQL",
-      "agentic systems"
-    ],
-    "posted": "2026-11-05T14:15:34.703Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "YC W24"
-    ]
-  },
-  {
-    "dedupeKey": "job:938ceebd-f400-48e1-9a22-17ac922ece42",
-    "companyId": "company_efeca18612b0cb47a32462c9740ea195",
-    "company": "Mimica",
-    "companyDomain": "mimica.ai",
-    "role": "Forward Deployed Engineer, Intelligent Automation",
-    "applyUrl": "https://www.landed.jobs/jobs/938ceebd-f400-48e1-9a22-17ac922ece42?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A938ceebd-f400-48e1-9a22-17ac922ece42",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "Python",
-      "REST APIs",
-      "JSON",
-      "SQL",
-      "Google Cloud Platform (GCP)",
-      "Git",
-      "CI/CD pipelines",
-      "Claude",
-      "Gemini",
-      "GPT",
-      "UiPath",
-      "Docker"
-    ],
-    "posted": "2026-11-05T13:40:22.480Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:ea9d85ff-31f1-46e1-a62d-afe57a633d9b",
-    "companyId": "company_d7e6fb82f6cab606bc87cfba22b7e77d",
-    "company": "Shermco Industries",
-    "companyDomain": "shermco.com",
-    "role": "AI Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/ea9d85ff-31f1-46e1-a62d-afe57a633d9b?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Aea9d85ff-31f1-46e1-a62d-afe57a633d9b",
-    "location": "Irving, TX",
-    "locations": [
-      "Irving, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "LLM",
-      "Python",
-      "SQL",
-      "REST APIs",
-      "retrieval-augmented generation",
-      "AWS",
-      "Azure",
-      "Salesforce"
-    ],
-    "posted": "2026-11-05T05:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:5624d96d-596a-4fe6-98aa-92c758f13893",
-    "companyId": "company_92362b0586ea81a8418af9db99c61795",
-    "company": "OpenLoop",
-    "companyDomain": "openloophealth.com",
-    "role": "Senior Engineering Manager, Forward Deployed Engineering",
-    "applyUrl": "https://www.landed.jobs/jobs/5624d96d-596a-4fe6-98aa-92c758f13893?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A5624d96d-596a-4fe6-98aa-92c758f13893",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-11-05T00:48:05.272Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:f6aff966-ff5b-4620-88b4-3eac2de1dd43",
-    "companyId": "company_2cccac17c7ec6f569605966b722726da",
-    "company": "Ingram Micro",
-    "companyDomain": "ingrammicro.com",
-    "role": "Principal Forward Deployed Engineer, Google Cloud",
-    "applyUrl": "https://www.landed.jobs/jobs/f6aff966-ff5b-4620-88b4-3eac2de1dd43?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3Af6aff966-ff5b-4620-88b4-3eac2de1dd43",
-    "location": "Irvine, CA",
-    "locations": [
-      "Irvine, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "principal",
-    "skills": [
-      "Google Cloud",
-      "LLMs",
-      "AI Agents",
-      "RAG",
-      "vector search",
-      "CI/CD"
-    ],
-    "posted": "2026-11-05T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:27ae8e42-0015-499b-94d2-953014be7fe9",
-    "companyId": "company_0dc5cac69e62ba3bb679143e559925f5",
-    "company": "Generalist",
-    "companyDomain": "generalistai.com",
-    "role": "Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/27ae8e42-0015-499b-94d2-953014be7fe9?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A27ae8e42-0015-499b-94d2-953014be7fe9",
-    "location": "Boston, MA",
-    "locations": [
-      "Boston, MA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "designing integrations across APIs, services, or complex systems",
-      "software engineering fundamentals"
-    ],
-    "posted": "2026-11-04T22:23:10.655Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:066f90a9-3c46-40d0-a704-cc15cf8a3d22",
-    "companyId": "company_0dc5cac69e62ba3bb679143e559925f5",
-    "company": "Generalist",
-    "companyDomain": "generalistai.com",
-    "role": "Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/066f90a9-3c46-40d0-a704-cc15cf8a3d22?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A066f90a9-3c46-40d0-a704-cc15cf8a3d22",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "APIs"
-    ],
-    "posted": "2026-11-04T22:21:29.503Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:0bf69758-7c75-4862-9ac6-36f654cd15f2",
-    "companyId": "company_12c926417a48eb39acb9d3051d18ceed",
-    "company": "Anyscale",
-    "companyDomain": "anyscale.com",
-    "role": "Forward Deployed Engineer - AI/ML Platforms",
-    "applyUrl": "https://www.landed.jobs/jobs/0bf69758-7c75-4862-9ac6-36f654cd15f2?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A0bf69758-7c75-4862-9ac6-36f654cd15f2",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "distributed systems",
-      "AWS",
-      "Azure",
-      "Terraform",
-      "CI/CD",
-      "Python",
-      "Java",
-      "Go"
-    ],
-    "posted": "2026-11-04T20:05:15.293Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$1B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:34c47e2a-63cd-431f-99fd-3d3f4ede19c9",
-    "companyId": "company_459816b08b3a83b70136917d06a6e82a",
-    "company": "Pramaana Labs",
-    "companyDomain": "pramaanalabs.ai",
-    "role": "Forward Deployed Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/34c47e2a-63cd-431f-99fd-3d3f4ede19c9?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A34c47e2a-63cd-431f-99fd-3d3f4ede19c9",
-    "location": "Palo Alto, CA · Bengaluru, India",
-    "locations": [
-      "Palo Alto, CA",
-      "Bengaluru, India"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "Python",
-      "TypeScript",
-      "APIs",
-      "backend development",
-      "LLM applications",
-      "evaluation",
-      "developer tools"
-    ],
-    "posted": "2026-11-04T19:51:49.341Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:71103473-c8c2-48f4-bdac-e684e4f90a8b",
-    "companyId": "company_703f988973ae0a4f30ff0f32a1c066eb",
-    "company": "Fanatics",
-    "companyDomain": "fanatics.com",
-    "role": "Senior Forward Deployed AI Engineer— Strategic Finance",
-    "applyUrl": "https://www.landed.jobs/jobs/71103473-c8c2-48f4-bdac-e684e4f90a8b?utm_source=github&utm_medium=referral&utm_campaign=github-forward-deployed-engineer-jobs&utm_content=job%3A71103473-c8c2-48f4-bdac-e684e4f90a8b",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "LLMs",
-      "agentic workflows"
-    ],
-    "posted": "2026-11-04T18:00:24.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$31B valuation",
-      "Late stage"
-    ]
   }
 ]
